@@ -25,7 +25,6 @@ Rust 编写，原生 Win32 界面，零第三方依赖。当前版本 0.2.0，�
 - 界面：原生 Win32
 - 体积：**约 278 KB**（`opt-level="z"` + LTO + strip + panic=abort）
 - 平台：Windows 10/11（需系统自带 `winget` / 应用安装程序 App Installer）
->>>>>>> cdd1f8e24c65ada017232c9fd4a5dbe239201542
 
 **Code by Deepseek v4.1 Flash (1017)**
 
